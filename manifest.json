@@ -1,0 +1,22 @@
+{
+  "name": "Tragones",
+  "short_name": "Tragones",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fbd9ba",
+  "theme_color": "#a83f2b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
